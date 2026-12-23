@@ -25,7 +25,7 @@ ErrorDocument 404 /404.html
     # THE_REQUEST prevents a second redirect after an internal file rewrite.
     # Existing query strings (enquiry preselection / permanent TV QR) survive.
     RewriteCond %{THE_REQUEST} \s/+[^?\s]*(?:/|/index\.html)[?\s] [NC]
-    RewriteRule ^(about|rooms|dining|dining-refurbishment|activities|gallery|conference|reviews|contact|gift-vouchers|events|past-events|privacy-policy|pasta-don|art|terry-walsh|wai-i-kukawaka|compendium)(?:/+|/index\.html)$ https://www.oceansresorthotel.co.nz/$1 [R=301,L,NE]
+    RewriteRule ^(about|rooms|dining|dining-refurbishment|activities|gallery|conference|reviews|contact|gift-vouchers|events|past-events|privacy-policy|pasta-don|art|terry-walsh|wai-i-kukawaka|dorothy-waetford|compendium)(?:/+|/index\.html)$ https://www.oceansresorthotel.co.nz/$1 [R=301,L,NE]
 
     RewriteCond %{THE_REQUEST} \s/+index\.html[?\s] [NC]
     RewriteRule ^index\.html$ https://www.oceansresorthotel.co.nz/ [R=301,L,NE]
@@ -42,5 +42,5 @@ ErrorDocument 404 /404.html
     RewriteRule ^404\.html$ - [R=404,L]
 
     # Explicit public routes only: no SPA catch-all and no soft 404s.
-    RewriteRule ^(about|rooms|dining|dining-refurbishment|activities|gallery|conference|reviews|contact|gift-vouchers|events|past-events|privacy-policy|pasta-don|art|terry-walsh|wai-i-kukawaka|compendium)$ $1/index.html [END]
+    RewriteRule ^(about|rooms|dining|dining-refurbishment|activities|gallery|conference|reviews|contact|gift-vouchers|events|past-events|privacy-policy|pasta-don|art|terry-walsh|wai-i-kukawaka|dorothy-waetford|compendium)$ $1/index.html [END]
 </IfModule>
